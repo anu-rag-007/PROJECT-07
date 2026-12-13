@@ -1,6 +1,6 @@
 # PROJECT-07 — LUCID: Reality?
 
-> **Closed-loop EEG sleep-stage classification and haptic stimulation pipeline for the LUCID: Reality? research project.**
+> **Closed-loop EEG sleep-stage classification and haptic stimulation pipeline for the LUCID: Reality? Research Project.**
 
 [![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
